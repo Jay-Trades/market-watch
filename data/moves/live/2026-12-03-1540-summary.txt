@@ -1,0 +1,4 @@
+What: Bitcoin up 2.6% in an hour to 54,065 after a 14% quantum-scare crash; Zcash up 26% in 4h to 886.
+Why: Bitcoin is bouncing after about $1.6B of long liquidations; Zcash rallied after publishing a quantum-resistant upgrade, Bonsai.
+Confidence: Medium for Zcash, low to medium for Bitcoin's bounce lasting.
+Watch: Bitcoin 54,000 and 51,000, tonight's ETF flows, Zcash 897 and a Bonsai ship date.
