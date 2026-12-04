@@ -1,0 +1,4 @@
+What: Bitcoin at 48,300, about 7% down since Friday's open after a 47,700 low. Zcash up 4% in the hour to 963.
+Why: Likely AI-stock selloff (OpenAI revenue miss, Nvidia filing delay) plus quantum-security fears and the 50,000 break. Zcash on quantum-resistant rotation.
+Confidence: Medium for Bitcoin's drop, low for Zcash's last hour.
+Watch: 47,700 and 45,000 over the weekend, Friday ETF flows, Monday chip stocks, Fed Dec 9.
