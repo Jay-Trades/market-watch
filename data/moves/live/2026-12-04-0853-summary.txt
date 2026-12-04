@@ -1,0 +1,4 @@
+What: Bitcoin 50,533, down 9.7% over 24h, broke Thursday's 50,958 low; Zcash 877, cooling 4% in 4h.
+Why: Likely supply: $716M ETF outflow Thursday (largest since May), Metaplanet may sell 6,600 BTC, on top of quantum fears.
+Confidence: Medium for the trend, low for the overnight leg's exact trigger.
+Watch: BTC 50,000 and 51,600, Friday's ETF flows and US open, ZEC 850.
