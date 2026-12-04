@@ -1,0 +1,4 @@
+What: Bitcoin 52,942, down 10.5% over 24h; Zcash 951, up 22% to a new high.
+Why: Mostly Thursday's quantum-scare crash; Core developers' 4:24pm post-quantum pledge drove the 4h bounce; ZEC still on Bonsai.
+Confidence: Medium for the day, low for the last hour's 1.3% dip (no news found).
+Watch: BTC 51,000 and 54,800, Thursday's ETF flows, ZEC 934 and open interest.
