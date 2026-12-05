@@ -1,0 +1,4 @@
+What: Bitcoin down 4.9% in the last hour to 41,300, below Friday night's 41,700 low; Zcash down 6.4%.
+Why: The overnight bounce failed. Fake "Satoshi moved" headlines fed quantum fears, then stops hit on thin weekend trading.
+Confidence: Low for this hour, medium for the leverage-driven trend.
+Watch: 40,000 and 38,000, early coins reaching exchanges, Monday's ETF flows.
