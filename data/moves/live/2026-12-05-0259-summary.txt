@@ -1,0 +1,4 @@
+What: Bitcoin down 8.3% in 4 hours to 43,964 after Friday's close, bouncing 1.6% off a reported ~42k low.
+Why: Likely an unverified Shkreli claim that OpenAI cracked P=BQP, plus margin calls and liquidations below 44k.
+Confidence: Medium. OpenAI denied the claim, but its exact timing versus the drop is unconfirmed.
+Watch: 42,000 low and 47,600 reclaim, weekend lender margin calls, Monday ETF flows.
