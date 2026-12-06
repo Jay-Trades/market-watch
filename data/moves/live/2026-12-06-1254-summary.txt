@@ -1,0 +1,4 @@
+What: Bitcoin up 3.8% in the last hour to 46,772, peaking at 47,101; up 8% since Saturday evening.
+Why: Likely a short squeeze after the oversold flush: $26M of shorts vs $1M of longs liquidated. No news found.
+Confidence: Low for this hour, medium that it's a relief bounce, not a trend change.
+Watch: Holding 45,000 vs fading back under it, 50,000, Monday's ETF flows, Fed decision Dec 9.
